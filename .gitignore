@@ -1,0 +1,15 @@
+# macOS clutter
+.DS_Store
+**/.DS_Store
+
+# PyCharm / IntelliJ project files
+.idea/
+.idea/**
+
+# Optional: ignore Python cache files
+__pycache__/
+*.pyc
+
+# Optional: ignore virtual environments
+venv/
+.env/
